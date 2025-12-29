@@ -4,6 +4,7 @@ const mongoose = require("mongoose")
 const path = require("path")
 const methodOverride = require("method-override")
 const Listing = require("./models/listing.js")
+const User = require("./models/user.js")
 const PORT = 3000;
 const listingRoute = require("./routes/listings.js")
 const reviewRoute = require("./routes/routes.js")
@@ -11,7 +12,6 @@ const userRoute = require("./routes/user.js")
 const session = require("express-session");
 const flash = require("connect-flash");
 const passport = require("passport")
-const User = require("./models/user.js")
 const LocalStratergy = require("passport-local")
 
 app.set("view engine", "ejs");
@@ -50,7 +50,6 @@ app.use(flash())
 app.use(passport.initialize());
 app.use(passport.session());
 passport.use(new LocalStratergy(User.authenticate())) 
-
 passport.serializeUser(User.serializeUser());
 passport.deserializeUser(User.deserializeUser());
 

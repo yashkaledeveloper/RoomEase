@@ -211,26 +211,117 @@
   <body>
     <%- include('../boilerplate/navbar') %>
       <!-- Search Bar -->
-      <div class="search-bar">
-        <div class="search-section">
-          <strong>Where</strong>
-          <span>Search destinations</span>
-        </div>
-        <div class="search-section">
-          <strong>Check in</strong>
-          <span>Add dates</span>
-        </div>
-        <div class="search-section">
-          <strong>Check out</strong>
-          <span>Add dates</span>
-        </div>
-        <div class="search-section">
-          <strong>Who</strong>
-          <span>Add guests</span>
-        </div>
-        <div class="search-icon">🔍</div>
-      </div>
-    </nav>
+     
+    <!-- </nav> -->
+
+    <style>
+      .form-container {
+      display: flex;
+      gap: 40px;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      /* background: #fff; */
+      padding: 30px 40px;
+      justify-content: center;
+    }
+
+
+    h2 {
+      width: 100%;
+      font-size: 18px;
+      color: #333;
+      margin: 0 0 8px;
+    }
+
+    label {
+      font-weight: 500;
+      color: #555;
+      font-size: 14px;
+    }
+
+    select {
+      padding: 8px 10px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      outline: none;
+      font-size: 14px;
+      transition: 0.3s;
+      background: white;
+    }
+
+    select:focus {
+      border-color: #007bff;
+      box-shadow: 0 0 3px #007bff;
+    }
+
+    button {
+      background: #007bff;
+      color: #fff;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #0056b3;
+    }
+    </style>
+    <div class="form-container">
+
+    <!-- Form 1: Location Selection -->
+    <form>
+      <h2>Select Location</h2>
+      <label for="country">Country:</label>
+      <select id="country" name="country">
+        <option value="">Select Country</option>
+        <option>India</option>
+        <option>USA</option>
+        <option>Canada</option>
+      </select>
+
+      <label for="state">State:</label>
+      <select id="state" name="state">
+        <option value="">Select State</option>
+        <option>Maharashtra</option>
+        <option>Gujarat</option>
+        <option>Delhi</option>
+      </select>
+
+      <label for="district">District:</label>
+      <select id="district" name="district">
+        <option value="">Select District</option>
+        <option>Pune</option>
+        <option>Mumbai</option>
+        <option>Surat</option>
+      </select>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <!-- Form 2: Sorting Options -->
+    <form>
+      <h2>Sort Options</h2>
+      <label for="price">Sort by Price:</label>
+      <select id="price" name="price">
+        <option value="">Select Option</option>
+        <option value="low-to-high">Low to High</option>
+        <option value="high-to-low">High to Low</option>
+      </select>
+
+      <label for="review">Sort by Review:</label>
+      <select id="review" name="review">
+        <option value="">Select Option</option>
+        <option value="review-high-to-low">High to Low</option>
+        <option value="review-low-to-high">Low to High</option>
+      </select>
+
+      <button type="submit">Apply</button>
+    </form>
+
+    </div>
 
     <ul
       class="card-list"

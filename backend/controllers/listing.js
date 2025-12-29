@@ -38,7 +38,7 @@ module.exports.info = async (req, res) => {
       populate: { path: 'author', model: 'User' }
     })
     .populate('owner');
-  console.log(info)
+  // console.log(info)
   res.render("listing/info.ejs", { info })
 }
 
