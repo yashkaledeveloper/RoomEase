@@ -32,7 +32,7 @@ const sessionOptions = {
 }
 
 
-const MONGO_URL = 'mongodb://127.0.0.1:27017/Airbnb';
+const MONGO_URL = 'mongodb+srv://yashprogrammers_db_user:8QGS9NIPenATiExx@roomease.aghgx0g.mongodb.net/';
 
 main().then(() => { console.log("connected mongoose"); }).catch(err => console.log(err));
 async function main() {

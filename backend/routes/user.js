@@ -11,7 +11,7 @@ router.post("/signup", async (req, res) => {
     let {username, email, password} = req.body;
     const signupInfo = new User({username, email})
     let user = await User.register(signupInfo, password)
-    console.log(user);
+    
     req.login(user, (err) => {
         if(err) {
             return next(err)

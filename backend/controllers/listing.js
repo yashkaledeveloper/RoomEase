@@ -2,8 +2,6 @@ const Listing = require("../models/listing")
 
 module.exports.index = async (req, res) => {
   let allListing = await Listing.find({});
-  // console.log(allListing[0].url.link);
-  
   res.render("listing/index.ejs", { allListing })
 }
 
