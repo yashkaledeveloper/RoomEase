@@ -74,11 +74,6 @@ app.use("/listing/:id/review", reviewRoute)
 app.use("/", userRoute);
 
 
-// app.get("/api/listing", async (req, res) => {
-//   let data = await Listing.find({})
-//   res.send(data)
-// })
-
 // app.get("/testListing",async (req, res)=> {
 //   let listex = new Listing({
 //     title: "Gautala Forest",
