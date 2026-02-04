@@ -32,7 +32,7 @@ const sessionOptions = {
 }
 
 
-const MONGO_URL = 'mongodb+srv://yashprogrammers_db_user:8QGS9NIPenATiExx@roomease.aghgx0g.mongodb.net/';
+const MONGO_URL = 'mongodb+srv://yashprogrammers_db_user:8QGS9NIPenATiExx@roomease.aghgx0g.mongodb.net/roomease?appName=RoomEase';
 
 main().then(() => { console.log("connected mongoose"); }).catch(err => console.log(err));
 async function main() {
